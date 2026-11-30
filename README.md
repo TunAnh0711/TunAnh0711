@@ -8,7 +8,7 @@ Tôi xây các hệ thống nhỏ từ đầu đến cuối — parser nhị ph�
 
 ## Giới thiệu
 
-Sinh viên Trường Đại học Thuỷ Lợi. Phần lớn thời gian dành cho việc đọc định dạng file, dựng engine nhỏ, và viết lại những thứ đã có sẵn để hiểu chúng chạy thế nào.
+Sinh viên Trường Đại học Công Nghệ -Đại Học Quốc Gia Hà Nội. Phần lớn thời gian dành cho việc đọc định dạng file, dựng engine nhỏ, và viết lại những thứ đã có sẵn để hiểu chúng chạy thế nào.
 
 Ba hướng đang theo:
 
