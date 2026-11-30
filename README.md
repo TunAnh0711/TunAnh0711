@@ -75,11 +75,9 @@ Nguyên tắc làm việc: tự viết khi học được nhiều hơn là impor
 
 ## Liên hệ
 
-| Kênh | Liên kết |
-| :--- | :--- |
-| GitHub | [github.com/TunAnh0711](https://github.com/TunAnh0711) |
-| Email | [tun228922@gmail.com](mailto:tun228922@gmail.com) |
-| Khu vực | Việt Nam · GMT+7 |
+- **GitHub** — [github.com/TunAnh0711](https://github.com/TunAnh0711)
+- **Email** — [tun228922@gmail.com](mailto:tun228922@gmail.com)
+- **Khu vực** — Việt Nam · GMT+7
 
 Mở cho trao đổi về parser, đồ hoạ web, và công cụ nhỏ.
 
