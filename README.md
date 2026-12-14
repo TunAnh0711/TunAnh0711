@@ -24,13 +24,13 @@
 
 | Dự án | Lĩnh vực & Stack | Tóm tắt |
 | :--- | :--- | :--- |
-| ⚡ **[PetitPlanet-Photon](https://github.com/TunAnh0711/PetitPlanet-Photon)** | `C++20` · `DX11/12` · `ImGui` · `IL2CPP` | Bảng hỗ trợ trong game cho *Petit Planet* (VI / EN / ZH) với Automation, ESP, TuTu Card ESP & `FaultGuard` |
-| 🧱 **[minecraft-esp-external](https://github.com/TunAnh0711/minecraft-esp-external)** | `Java 25` · `Fabric 26.3` · `.NET 10` · `Win32` | Overlay ESP chạy ngoài tiến trình Minecraft qua UDP `240Hz`, ẩn hoàn toàn khỏi OBS Capture |
-| 🎓 **[AUTO-DKMH-TLU](https://github.com/TunAnh0711/AUTO-DKMH-TLU)** | `JavaScript` · `Node.js` · `TLS Pinning` | Công cụ tự động đăng ký học phần Đại học Thủy Lợi chạy cục bộ (`localhost`), không dependency |
+|  **[PetitPlanet-Photon](https://github.com/TunAnh0711/PetitPlanet-Photon)** | `C++20` · `DX11/12` · `ImGui` · `IL2CPP` | Bảng hỗ trợ trong game cho *Petit Planet* (VI / EN / ZH) với Automation, ESP, TuTu Card ESP & `FaultGuard` |
+|  **[minecraft-esp-external](https://github.com/TunAnh0711/minecraft-esp-external)** | `Java 25` · `Fabric 26.3` · `.NET 10` · `Win32` | Overlay ESP chạy ngoài tiến trình Minecraft qua UDP `240Hz`, ẩn hoàn toàn khỏi OBS Capture |
+|  **[AUTO-DKMH-TLU](https://github.com/TunAnh0711/AUTO-DKMH-TLU)** | `JavaScript` · `Node.js` · `TLS Pinning` | Công cụ tự động đăng ký học phần Đại học Thủy Lợi chạy cục bộ (`localhost`), không dependency |
 
 ---
 
-### ⚡ 1. [PetitPlanet-Photon](https://github.com/TunAnh0711/PetitPlanet-Photon)
+###  1. [PetitPlanet-Photon](https://github.com/TunAnh0711/PetitPlanet-Photon)
 
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20" />
@@ -48,7 +48,7 @@
 
 ---
 
-### 🧱 2. [minecraft-esp-external](https://github.com/TunAnh0711/minecraft-esp-external)
+###  2. [minecraft-esp-external](https://github.com/TunAnh0711/minecraft-esp-external)
 
 <p>
   <img src="https://img.shields.io/badge/Minecraft-26.3%20(Fabric)-52A535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 26.3" />
@@ -66,7 +66,7 @@
 
 ---
 
-### 🎓 3. [AUTO-DKMH-TLU](https://github.com/TunAnh0711/AUTO-DKMH-TLU)
+###  3. [AUTO-DKMH-TLU](https://github.com/TunAnh0711/AUTO-DKMH-TLU)
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-Node.js-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
