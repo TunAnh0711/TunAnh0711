@@ -1,86 +1,134 @@
-# Tun
+<div align="center">
 
-`@TunAnh0711` · `071107` · Việt Nam
+<h1>Hi, I'm Tun 👋</h1>
 
-Tôi xây các hệ thống nhỏ từ đầu đến cuối — parser nhị phân, runtime đồ hoạ, công cụ web tự động hoá. Ưu tiên code chạy được, ít phụ thuộc, và đọc lại được sau sáu tháng.
+<p><strong>@TunAnh0711</strong> · Sinh viên <strong>UET-VNU</strong> · Việt Nam (GMT+7)</p>
+
+<p>
+  <em>Xây hệ thống từ đầu đến cuối — từ hook DirectX / IL2CPP, overlay chống lộ stream ngoài tiến trình,<br/>
+  đến công cụ tự động hoá chạy cục bộ ít phụ thuộc.</em>
+</p>
+
+<p>
+  <a href="https://github.com/TunAnh0711"><img src="https://img.shields.io/badge/GitHub-@TunAnh0711-181717?style=flat-square&logo=github" alt="GitHub @TunAnh0711" /></a>
+  <img src="https://img.shields.io/badge/Discord-@users__0711-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord @users_0711" />
+  <a href="mailto:tun228922@gmail.com"><img src="https://img.shields.io/badge/Email-tun228922%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Location-Vietnam%20(GMT%2B7)-00B894?style=flat-square" alt="Vietnam GMT+7" />
+</p>
+
+</div>
 
 ---
 
-## Giới thiệu
+## 🔥 3 Dự án chính · Featured Projects
 
-Sinh viên Trường Đại học Công Nghệ -Đại Học Quốc Gia Hà Nội. Phần lớn thời gian dành cho việc đọc định dạng file, dựng engine nhỏ, và viết lại những thứ đã có sẵn để hiểu chúng chạy thế nào.
-
-Ba hướng đang theo:
-
-- **Đồ hoạ realtime trên web** — Three.js, WebGL, kiến trúc ECS.
-- **Định dạng nhị phân & reverse engineering** — Source 2 demo, cấu trúc entity.
-- **Công cụ tự động hoá** — Node thuần, không dependency, chạy cục bộ.
-
-Nguyên tắc làm việc: tự viết khi học được nhiều hơn là import; thêm dependency khi thời gian đắt hơn hiểu biết.
-
----
-
-## Kỹ năng
-
-| Nhóm | Công nghệ | Áp dụng vào |
+| Dự án | Lĩnh vực & Stack | Tóm tắt |
 | :--- | :--- | :--- |
-| Ngôn ngữ | `TypeScript` · `JavaScript` · `C++20` · `Java` · `HTML/CSS` | Toàn bộ dự án |
-| Đồ hoạ & game | `Three.js` · `WebGL` · `bitecs` · `Canvas 2D` | MOBAGAME, HALF NIFE |
-| Hệ thống | `Win32` · `.NET 10` · `UDP` · `protobuf` · `MSVC` | cs2-demoparser-cpp, ESP overlay |
-| Web & tooling | `Node.js` · `REST` · `WebSocket` · `ffmpeg` · `Git` | AUTO-DKMH-TLU, madstore |
+| ⚡ **[PetitPlanet-Photon](https://github.com/TunAnh0711/PetitPlanet-Photon)** | `C++20` · `DX11/12` · `ImGui` · `IL2CPP` | Bảng hỗ trợ trong game cho *Petit Planet* (VI / EN / ZH) với Automation, ESP, TuTu Card ESP & `FaultGuard` |
+| 🧱 **[minecraft-esp-external](https://github.com/TunAnh0711/minecraft-esp-external)** | `Java 25` · `Fabric 26.3` · `.NET 10` · `Win32` | Overlay ESP chạy ngoài tiến trình Minecraft qua UDP `240Hz`, ẩn hoàn toàn khỏi OBS Capture |
+| 🎓 **[AUTO-DKMH-TLU](https://github.com/TunAnh0711/AUTO-DKMH-TLU)** | `JavaScript` · `Node.js` · `TLS Pinning` | Công cụ tự động đăng ký học phần Đại học Thủy Lợi chạy cục bộ (`localhost`), không dependency |
 
 ---
 
-## Dự án
+### ⚡ 1. [PetitPlanet-Photon](https://github.com/TunAnh0711/PetitPlanet-Photon)
 
-### Đồ hoạ & game
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20" />
+  <img src="https://img.shields.io/badge/DirectX-11%20%7C%2012-6C5CE7?style=flat-square" alt="DX11 / DX12" />
+  <img src="https://img.shields.io/badge/UI-Dear%20ImGui%20%2B%20MinHook-00B4D8?style=flat-square" alt="ImGui + MinHook" />
+  <img src="https://img.shields.io/badge/Runtime-IL2CPP%20x64-F39C12?style=flat-square" alt="IL2CPP x64" />
+  <img src="https://img.shields.io/badge/Lang-VI%20%C2%B7%20EN%20%C2%B7%20ZH-00B894?style=flat-square" alt="VI EN ZH" />
+</p>
 
-- **[MOBAGAME](https://github.com/TunAnh0711/MOBAGAME)** — Aether Rift 3D: MOBA 3D chạy hoàn toàn trên trình duyệt, không server, không tài khoản. Bản đồ 240×240, 5 tướng với 20 kỹ năng, 9 bot, mô phỏng ECS cố định 30Hz.
-  <br><sub>`TypeScript` · `Three.js` · `bitecs` · `WebGL`</sub>
+> Bảng hỗ trợ trong game cho **Petit Planet (星布谷地)** trên Windows x64 — thiết kế modular, giao diện đa ngôn ngữ (VI / EN / ZH) và ưu tiên độ ổn định khi vận hành.
 
-- **[VNXX](https://github.com/TunAnh0711/VNXX)** — HALF NIFE: roguelite bắn sinh tồn góc nhìn từ trên xuống, bối cảnh lò phản ứng đã chết. 5 màn, 5 boss ba phase, 20 vũ khí, 53 thẻ nâng cấp, co-op LAN.
-  <br><sub>`JavaScript` · `Canvas 2D` · `WebSocket`</sub>
-
-### Hệ thống & phân tích nhị phân
-
-- **[cs2-demoparser-cpp](https://github.com/TunAnh0711/cs2-demoparser-cpp)** — Hiện thực lại từ đầu định dạng demo Source 2 bằng C++20: đọc file `.dem`, dựng lại entity graph, phân giải vị trí và loadout của từng người chơi, xuất radar động kèm bảng điểm. Không game file, không thư viện ngoài.
-  <br><sub>`C++20` · `protobuf` · `MSVC` · `Win32`</sub>
-
-- **[minecraft-esp-external](https://github.com/TunAnh0711/minecraft-esp-external)** — Overlay ESP chạy ngoài tiến trình game theo kiến trúc hai process: Fabric bridge chiếu 3D→2D rồi truyền qua UDP nội bộ, overlay .NET vẽ bằng Win32 và tự loại khỏi capture của OBS.
-  <br><sub>`Java` · `Fabric` · `.NET 10` · `Win32`</sub>
-
-### Web & tự động hoá
-
-- **[AUTO-DKMH-TLU](https://github.com/TunAnh0711/AUTO-DKMH-TLU)** — Công cụ đăng ký học phần tự động cho sinh viên Đại học Thuỷ Lợi. Node thuần không `npm install`, ghim TLS CA của cổng trường, hai chế độ proxy/test, tự treo đợi khi lớp FULL.
-  <br><sub>`JavaScript` · `Node.js` · `TLS`</sub>
-
-- **[madstore](https://github.com/TunAnh0711/madstore)** — Cửa hàng tài khoản premium và nạp game dựng lại từ đầu: front-end tĩnh không bundler, lớp API nội bộ, đăng nhập, ví, giỏ hàng và đơn hàng thật. Chạy offline, không dependency.
-  <br><sub>`JavaScript` · `Node.js` · `REST`</sub>
-
-- **[dsh-wallpaper-engine-vi](https://github.com/TunAnh0711/dsh-wallpaper-engine-vi)** — Đưa wallpaper Wallpaper Engine lên web: scene render WebGL thời gian thực, tự hạ cấp sang MP4 hoặc khung tĩnh khi thiếu tài nguyên, kèm bản Việt hoá toàn bộ giao diện.
-  <br><sub>`JavaScript` · `WebGL` · `ffmpeg`</sub>
-
-### Lưu trữ
-
-- **[doctruyen-v1](https://github.com/TunAnh0711/doctruyen-v1)** — Thử nghiệm đọc truyện trên web, bản đầu tay trước khi chuyển sang các dự án có build và kiến trúc rõ ràng.
-  <br><sub>`HTML` · `CSS`</sub>
+- **Automation & QoL:** Thu hoạch theo khu vực, tưới nụ hoa theo lô, câu cá *Instant Hook* + *Auto-Reel* tự dọn âm thanh cuộn dây, *Auto-Cook* đa phần, nhận thưởng hằng ngày 1 chạm & tua nhanh / bỏ qua hội thoại.
+- **World ESP & TuTu Card ESP:** Hiển thị kiểu *Iris Pill* / *2D Box*, lọc sinh vật Hiếm (Tím) & Huyền Thoại (Vàng), chống đè chữ, kèm bảng nổi giải mã bài đối thủ TuTu theo thời gian thực.
+- **Safety-First Architecture:** Cơ chế `FaultGuard` cô lập lỗi SEH theo từng module, `Safe Mode` kiểm tra build `GameAssembly.dll` khi game cập nhật, phím <kbd>End</kbd> *Panic Stop* tức thì & bộ unit test độc lập (`Photon_Tests`).
 
 ---
 
-## Hiện tại
+### 🧱 2. [minecraft-esp-external](https://github.com/TunAnh0711/minecraft-esp-external)
 
-Đang triển khai parser demo Source 2 và lớp radar overlay. Tiếp theo: mở rộng hỗ trợ sang các bản build mới và tách phần render khỏi phần đọc.
+<p>
+  <img src="https://img.shields.io/badge/Minecraft-26.3%20(Fabric)-52A535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 26.3" />
+  <img src="https://img.shields.io/badge/Java-25%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25+" />
+  <img src="https://img.shields.io/badge/.NET%2010-Win32%20Overlay-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10 Win32" />
+  <img src="https://img.shields.io/badge/OBS-Stream%20Proof-00C853?style=flat-square" alt="Stream Proof OBS" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
+</p>
+
+> Overlay ESP chạy hoàn toàn **ngoài tiến trình Minecraft** — vô hình tuyệt đối trước OBS Game Capture, Window Capture và Display Capture.
+
+- **Kiến trúc 2 tiến trình sạch:** Không inject DLL, không đọc/ghi bộ nhớ ngoài tiến trình — *Fabric Bridge* chiếu tọa độ 3D→2D và truyền gói JSON v2 qua UDP nội bộ tới `240Hz`.
+- **Fail-Closed chống lộ Stream:** Áp dụng Win32 `WDA_EXCLUDEFROMCAPTURE` và kiểm tra ngược mỗi tick cho cả khung 3D, Status HUD lẫn *Director Menu* (<kbd>F9</kbd> song ngữ VI/EN).
+- **Độ trễ `< 1ms`:** Parse JSON không cấp phát (`Utf8JsonReader`), bù rung shader Iris, đi kèm `mock_sender.py` để test offline và bộ automated tests cho cả Overlay lẫn Fabric Mod.
 
 ---
 
-## Liên hệ
+### 🎓 3. [AUTO-DKMH-TLU](https://github.com/TunAnh0711/AUTO-DKMH-TLU)
 
-- **GitHub** — [github.com/TunAnh0711](https://github.com/TunAnh0711)
-- **Email** — [tun228922@gmail.com](mailto:tun228922@gmail.com)
-- **Khu vực** — Việt Nam · GMT+7
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-Node.js-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero%20(Native%20Node)-00B894?style=flat-square" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/Security-TLS%20CA%20Pinning-0984E3?style=flat-square" alt="TLS Pinning" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
+</p>
 
-Mở cho trao đổi về parser, đồ hoạ web, và công cụ nhỏ.
+> Công cụ tự động đăng ký học phần chạy hoàn toàn **cục bộ (`localhost`)** dành cho sinh viên Đại học Thủy Lợi (TLU).
+
+- **Node.js thuần 100%:** Không cần `npm install`, ghim chứng chỉ TLS CA cổng trường và không thu thập hay gửi `Bearer Token` / cookie ra bất kỳ máy chủ ngoài nào.
+- **Đăng ký thông minh:** Giãn nhịp request ngẫu nhiên tránh quá tải server, tự bám đợi khi lớp FULL, hỗ trợ tải lại lịch & hủy lớp học phần trực tiếp trên giao diện web nội bộ.
+- **Kiểm soát trực quan:** Tích hợp chế độ proxy / test, bảng `Result` theo dõi trạng thái từng môn theo thời gian thực và nút xóa bộ nhớ đệm lỗi riêng cho từng lớp.
 
 ---
 
-[Tất cả repository](https://github.com/TunAnh0711?tab=repositories)
+## 🛠️ Công nghệ & Hướng tập trung · Tech Stack & Focus
+
+| Nhóm | Công nghệ | Định hướng |
+| :--- | :--- | :--- |
+| **Languages** | `C++20` · `C# / .NET 10` · `Java` · `TypeScript` · `JavaScript` | Nền tảng cho hệ thống hiệu năng cao & công cụ web |
+| **Systems & Graphics** | `Win32 API` · `DirectX 11/12` · `IL2CPP` · `CMake / MSVC` · `Three.js / WebGL` | Hook runtime, overlay trong suốt, parser nhị phân & đồ họa 3D |
+| **Web & Tooling** | `Node.js` · `REST / WebSocket` · `TLS` · `Git` | Tự động hoá cục bộ không phụ thuộc ngoài |
+
+- **Systems & Reverse Engineering:** Đọc định dạng nhị phân, runtime IL2CPP, Win32 hooking & kiến trúc cách ly lỗi.
+- **Đồ họa & Overlay thời gian thực:** DirectX 11/12, Win32 transparent overlay, Three.js / WebGL & ECS.
+- **Công cụ tự động hoá cục bộ:** Node thuần, ít hoặc không phụ thuộc ngoài, giữ toàn quyền kiểm soát dữ liệu trên máy người dùng.
+
+> *Nguyên tắc làm việc: Tự viết khi học được nhiều hơn là import; chỉ thêm dependency khi thời gian đắt hơn sự thấu hiểu — ưu tiên code chạy được, gọn và đọc lại được sau nhiều tháng.*
+
+---
+
+## 📦 Một số dự án khác · Other Projects
+
+<details>
+<summary><strong>Xem thêm các repository tiêu biểu khác (nhấn để mở rộng)</strong></summary>
+
+| Dự án | Ngôn ngữ | Mô tả ngắn |
+| :--- | :--- | :--- |
+| **[cs2-demoparser-cpp](https://github.com/TunAnh0711/cs2-demoparser-cpp)** | `C++20` | Parser định dạng file demo Source 2 viết từ đầu bằng C++20: dựng entity graph, vị trí & loadout, xuất radar động kèm bảng điểm |
+| **[PetitPlanet-Fps-Unlocker](https://github.com/TunAnh0711/PetitPlanet-Fps-Unlocker)** | `C#` | Công cụ mở khóa giới hạn khung hình (FPS) cho *Petit Planet* |
+| **[MOBAGAME](https://github.com/TunAnh0711/MOBAGAME)** | `TypeScript` | *Aether Rift 3D* — MOBA 3D chạy hoàn toàn trên trình duyệt với Three.js + `bitecs` ECS 30Hz (bản đồ 240×240, 5 tướng, 20 kỹ năng) |
+| **[VNXX](https://github.com/TunAnh0711/VNXX)** | `JavaScript` | *HALF NIFE* — roguelite bắn sinh tồn top-down trên Canvas 2D (5 màn, 5 boss 3 phase, 20 vũ khí, co-op LAN WebSocket) |
+| **[Discord-Lyrics](https://github.com/TunAnh0711/Discord-Lyrics)** | `TypeScript` | Hiển thị lời bài hát realtime trên Discord |
+| **[madstore](https://github.com/TunAnh0711/madstore)** | `JavaScript` | Nền tảng cửa hàng dịch vụ & nạp game viết bằng Node thuần, không dependency, đầy đủ ví, giỏ hàng và đơn hàng |
+| **[dsh-wallpaper-engine-vi](https://github.com/TunAnh0711/dsh-wallpaper-engine-vi)** | `JavaScript` | Đưa scene WebGL của Wallpaper Engine lên web kèm UI tùy biến và bản Việt hóa |
+
+</details>
+
+---
+
+<div align="center">
+
+### 📬 Liên hệ · Contact
+
+Mở cho trao đổi về **Reverse Engineering**, **Systems / Graphics**, **Overlay**, và **Automation Tooling**.
+
+<p>
+  <a href="https://github.com/TunAnh0711">GitHub (@TunAnh0711)</a> ·
+  Discord <code>@users_0711</code> ·
+  <a href="mailto:tun228922@gmail.com">tun228922@gmail.com</a> ·
+  <a href="https://github.com/TunAnh0711?tab=repositories">Tất cả Repositories →</a>
+</p>
+
+</div>
