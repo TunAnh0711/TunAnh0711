@@ -1,53 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 246" width="470" height="246" role="img" aria-label="minecraft-esp-external Architecture Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 242" width="470" height="242" role="img" aria-label="minecraft-esp-external v3.0 Card">
   <defs>
-    <linearGradient id="mcBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#0F172A"/>
-    </linearGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="468" height="244" rx="14" fill="url(#mcBg)" stroke="#30363D" stroke-width="1.4"/>
-  <rect x="1" y="24" width="4" height="198" rx="2" fill="#10B981"/>
+  <rect x="0.75" y="0.75" width="468.5" height="240.5" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="0.75" y="22" width="3.5" height="198" fill="#3FB950"/>
 
   <!-- Header -->
-  <g transform="translate(24, 24)">
-    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z" fill="#34D399" transform="translate(0, 1) scale(1.1)"/>
-    <text x="24" y="15" class="sans" font-size="17" font-weight="800" fill="#F0F6FC">minecraft-esp-external</text>
-    <rect x="308" y="-1" width="114" height="21" rx="10.5" fill="#06281E" stroke="#059669" stroke-width="1"/>
-    <text x="365" y="13.5" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#34D399">STREAM-PROOF</text>
+  <g transform="translate(22, 22)">
+    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z" fill="#8B949E" transform="translate(0, 1) scale(1.08)"/>
+    <text x="23" y="15" class="sans" font-size="16.5" font-weight="800" fill="#58A6FF">minecraft-esp-external</text>
+    <rect x="292" y="-1" width="134" height="21" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="359" y="13.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#C9D1D9">V3.0 · DIRECT2D</text>
   </g>
 
   <!-- Description -->
-  <text x="24" y="66" class="sans" font-size="13.2" fill="#C9D1D9">Overlay ESP chạy hoàn toàn ngoài tiến trình Minecraft —</text>
-  <text x="24" y="86" class="sans" font-size="13.2" fill="#8B949E">vô hình trước OBS Game, Window &amp; Display Capture.</text>
+  <text x="22" y="64" class="sans" font-size="13" fill="#C9D1D9">Overlay Direct2D + DirectWrite ngoài tiến trình cho MC 26.3</text>
+  <text x="22" y="83" class="sans" font-size="13" fill="#8B949E">&amp; 1.21.11 — Radar 2D, PvP Suite, ẩn tuyệt đối trước OBS.</text>
 
-  <!-- 2-Process Pipeline Box -->
-  <g transform="translate(24, 104)">
-    <rect x="0" y="0" width="422" height="88" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
-    <text x="16" y="25" class="mono" font-size="11.6" font-weight="700" fill="#FBBF24">Fabric 26.3 (Java 25)</text>
-    <text x="172" y="25" class="mono" font-size="11" fill="#34D399">── 240Hz UDP ──▶</text>
-    <text x="292" y="25" class="mono" font-size="11.6" font-weight="700" fill="#A78BFA">.NET 10 Win32</text>
+  <!-- Architecture Box -->
+  <g transform="translate(22, 100)">
+    <rect x="0" y="0" width="426" height="90" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="14" y="24" class="mono" font-size="11.2" font-weight="700" fill="#F0F6FC">Fabric (26.3 | 1.21.11)</text>
+    <text x="174" y="24" class="mono" font-size="10.8" fill="#8B949E">── 240Hz UDP ──▶</text>
+    <text x="288" y="24" class="mono" font-size="11.2" font-weight="700" fill="#F0F6FC">.NET 10 Direct2D</text>
 
-    <line x1="16" y1="38" x2="406" y2="38" stroke="#21262D" stroke-width="1"/>
-    <text x="16" y="57" class="mono" font-size="11" fill="#8B949E">• Fail-Closed WDA_EXCLUDEFROMCAPTURE mỗi tick</text>
-    <text x="16" y="75" class="mono" font-size="11" fill="#8B949E">• Độ trễ &lt; 1ms · Zero-Alloc Utf8JsonReader · Iris Fix</text>
+    <line x1="14" y1="36" x2="412" y2="36" stroke="#21262D" stroke-width="1"/>
+    <text x="14" y="55" class="mono" font-size="10.8" fill="#8B949E">• Fail-Closed WDA_EXCLUDEFROMCAPTURE · &lt;1ms WM_ESP_FRAME</text>
+    <text x="14" y="74" class="mono" font-size="10.8" fill="#8B949E">• 2D Radar · Target HUD · AutoTotem / AutoShield / Profiles</text>
   </g>
 
-  <!-- Footer Stack -->
-  <g transform="translate(24, 212)">
-    <circle cx="6" cy="6" r="4.5" fill="#ED8B00"/>
-    <text x="16" y="10" class="mono" font-size="11.2" font-weight="600" fill="#C9D1D9">Java 25</text>
+  <!-- Footer -->
+  <g transform="translate(22, 208)">
+    <circle cx="5.5" cy="6" r="4" fill="#B07219"/>
+    <text x="15" y="10" class="mono" font-size="11" font-weight="600" fill="#C9D1D9">Java 25/21</text>
 
-    <circle cx="84" cy="6" r="4.5" fill="#8B5CF6"/>
-    <text x="94" y="10" class="mono" font-size="11.2" font-weight="600" fill="#C9D1D9">.NET 10</text>
+    <circle cx="102" cy="6" r="4" fill="#178600"/>
+    <text x="112" y="10" class="mono" font-size="11" font-weight="600" fill="#C9D1D9">.NET 10 D2D</text>
 
-    <circle cx="162" cy="6" r="4.5" fill="#10B981"/>
-    <text x="172" y="10" class="mono" font-size="11.2" font-weight="600" fill="#C9D1D9">Win32 API</text>
-
-    <text x="422" y="10" text-anchor="end" class="mono" font-size="11" fill="#8B949E">No DLL Inject · MIT ↗</text>
+    <text x="426" y="10" text-anchor="end" class="mono" font-size="10.8" fill="#8B949E">No DLL Inject · MIT ↗</text>
   </g>
 </svg>

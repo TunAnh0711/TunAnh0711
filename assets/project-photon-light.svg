@@ -1,78 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222" role="img" aria-label="PetitPlanet-Photon v2 Architecture Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" role="img" aria-label="PetitPlanet-Photon v2 Architecture Card">
   <defs>
-    <linearGradient id="pBgL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F8FAFC"/>
-    </linearGradient>
-    <linearGradient id="pAccentL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EA580C"/>
-      <stop offset="50%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
-    </linearGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="958" height="220" rx="14" fill="url(#pBgL)" stroke="#D0D7DE" stroke-width="1.4"/>
-  <rect x="1" y="24" width="4" height="174" rx="2" fill="url(#pAccentL)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="214.5" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="0.75" y="22" width="3.5" height="172" fill="#BC4C00"/>
 
   <!-- Header Row -->
-  <g transform="translate(28, 24)">
-    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z" fill="#0284C7" transform="translate(0, 2) scale(1.15)"/>
-    <text x="26" y="16" class="sans" font-size="19" font-weight="800" fill="#0F172A">PetitPlanet-Photon</text>
+  <g transform="translate(26, 22)">
+    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z" fill="#59636E" transform="translate(0, 2) scale(1.12)"/>
+    <text x="26" y="16" class="sans" font-size="18.5" font-weight="800" fill="#0969DA">PetitPlanet-Photon</text>
 
-    <rect x="236" y="0" width="146" height="22" rx="11" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.1"/>
-    <text x="309" y="15" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#C2410C">FLAGSHIP · PHOTON V2</text>
+    <rect x="234" y="0" width="144" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="306" y="15" text-anchor="middle" class="mono" font-size="10.8" font-weight="600" fill="#1F2328">FLAGSHIP · PHOTON V2</text>
 
-    <rect x="392" y="0" width="108" height="22" rx="11" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1"/>
-    <text x="446" y="15" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#047857">VI · EN · ZH</text>
+    <rect x="388" y="0" width="104" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="440" y="15" text-anchor="middle" class="mono" font-size="10.8" font-weight="600" fill="#59636E">VI · EN · ZH</text>
 
-    <text x="902" y="15" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">Windows x64 ↗</text>
+    <text x="906" y="15" text-anchor="end" class="mono" font-size="11.5" fill="#59636E">Windows x64 ↗</text>
   </g>
 
   <!-- Summary -->
-  <text x="28" y="68" class="sans" font-size="13.8" fill="#334155">Bảng hỗ trợ trong game cho Petit Planet (星布谷地) — Kiến trúc Rust v2 không sửa .text, không hook DXGI Present,</text>
-  <text x="28" y="88" class="sans" font-size="13.8" fill="#64748B">kết hợp Overlay GDI+ độc lập (13 danh mục ESP), tự động hoá thông minh &amp; bảng điều khiển C# .NET 10 WPF.</text>
+  <text x="26" y="64" class="sans" font-size="13.6" fill="#1F2328">Bảng hỗ trợ trong game cho Petit Planet (星布谷地) — Kiến trúc Rust v2 không vá .text, không hook DXGI Present,</text>
+  <text x="26" y="84" class="sans" font-size="13.6" fill="#59636E">kết hợp Overlay GDI+ độc lập (13 danh mục ESP), tự động hoá thông minh &amp; bảng điều khiển C# .NET 10 WPF.</text>
 
-  <!-- Architecture Pipeline Diagram -->
-  <g transform="translate(28, 104)">
-    <rect x="0" y="0" width="268" height="62" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="14" y="23" class="mono" font-size="12.2" font-weight="700" fill="#6D28D9">PhotonPanel (.NET 10 WPF)</text>
-    <text x="14" y="43" class="mono" font-size="11" fill="#475569">10 Tabs · Config/Logs · Panic Stop</text>
+  <!-- Flat Architecture Pipeline -->
+  <g transform="translate(26, 100)">
+    <rect x="0" y="0" width="270" height="60" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="14" y="23" class="mono" font-size="12" font-weight="700" fill="#1F2328">PhotonPanel (.NET 10 WPF)</text>
+    <text x="14" y="42" class="mono" font-size="11" fill="#59636E">10 Tabs · Config/Logs · Panic Stop</text>
 
-    <line x1="274" y1="31" x2="312" y2="31" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="3,3"/>
-    <polygon points="312,27 320,31 312,35" fill="#0284C7"/>
-    <text x="296" y="21" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#0284C7">IPC Pipe</text>
+    <line x1="276" y1="30" x2="314" y2="30" stroke="#59636E" stroke-width="1.4"/>
+    <polygon points="314,26.5 321,30 314,33.5" fill="#59636E"/>
+    <text x="298" y="21" text-anchor="middle" class="mono" font-size="9.5" fill="#59636E">IPC</text>
 
-    <rect x="324" y="0" width="270" height="62" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="338" y="23" class="mono" font-size="12.2" font-weight="700" fill="#C2410C">Rust Core + xLua Bridge</text>
-    <text x="338" y="43" class="mono" font-size="11" fill="#475569">Zero-Patch .data Swap · AES-256-GCM</text>
+    <rect x="326" y="0" width="270" height="60" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="340" y="23" class="mono" font-size="12" font-weight="700" fill="#1F2328">Rust Core + xLua Bridge</text>
+    <text x="340" y="42" class="mono" font-size="11" fill="#59636E">Zero-Patch .data Swap · AES-256-GCM</text>
 
-    <line x1="600" y1="31" x2="638" y2="31" stroke="#059669" stroke-width="1.6" stroke-dasharray="3,3"/>
-    <polygon points="638,27 646,31 638,35" fill="#059669"/>
-    <text x="622" y="21" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#059669">DIB Layer</text>
+    <line x1="602" y1="30" x2="640" y2="30" stroke="#59636E" stroke-width="1.4"/>
+    <polygon points="640,26.5 647,30 640,33.5" fill="#59636E"/>
+    <text x="624" y="21" text-anchor="middle" class="mono" font-size="9.5" fill="#59636E">DIB</text>
 
-    <rect x="650" y="0" width="254" height="62" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
-    <text x="664" y="23" class="mono" font-size="12.2" font-weight="700" fill="#0369A1">Standalone GDI+ Overlay</text>
-    <text x="664" y="43" class="mono" font-size="11" fill="#475569">Iris Pill ESP · Gather / Fish / Cook</text>
+    <rect x="652" y="0" width="254" height="60" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="666" y="23" class="mono" font-size="12" font-weight="700" fill="#1F2328">Standalone GDI+ Overlay</text>
+    <text x="666" y="42" class="mono" font-size="11" fill="#59636E">Iris Pill ESP · Gather / Fish / Cook</text>
   </g>
 
   <!-- Tech Footer -->
-  <g transform="translate(28, 184)">
-    <circle cx="6" cy="7" r="5" fill="#C2410C"/>
-    <text x="17" y="11" class="mono" font-size="11.5" font-weight="600" fill="#334155">Rust</text>
+  <g transform="translate(26, 180)">
+    <circle cx="6" cy="7" r="4.5" fill="#BC4C00"/>
+    <text x="16" y="11" class="mono" font-size="11.4" font-weight="600" fill="#1F2328">Rust</text>
 
-    <circle cx="68" cy="7" r="5" fill="#0284C7"/>
-    <text x="79" y="11" class="mono" font-size="11.5" font-weight="600" fill="#334155">xLua</text>
+    <circle cx="66" cy="7" r="4.5" fill="#0969DA"/>
+    <text x="76" y="11" class="mono" font-size="11.4" font-weight="600" fill="#1F2328">xLua</text>
 
-    <circle cx="132" cy="7" r="5" fill="#7C3AED"/>
-    <text x="143" y="11" class="mono" font-size="11.5" font-weight="600" fill="#334155">C# .NET 10 WPF</text>
+    <circle cx="128" cy="7" r="4.5" fill="#178600"/>
+    <text x="138" y="11" class="mono" font-size="11.4" font-weight="600" fill="#1F2328">C# .NET 10 WPF</text>
 
-    <circle cx="268" cy="7" r="5" fill="#059669"/>
-    <text x="279" y="11" class="mono" font-size="11.5" font-weight="600" fill="#334155">Win32 Layered GDI+</text>
+    <circle cx="262" cy="7" r="4.5" fill="#59636E"/>
+    <text x="272" y="11" class="mono" font-size="11.4" font-weight="600" fill="#1F2328">Win32 Layered GDI+</text>
 
-    <text x="902" y="11" text-anchor="end" class="mono" font-size="11.2" fill="#64748B">ECDSA P-256 · Obfuscar · End Panic Stop</text>
+    <text x="906" y="11" text-anchor="end" class="mono" font-size="11.2" fill="#59636E">ECDSA P-256 · Obfuscar · End Panic Stop</text>
   </g>
 </svg>
